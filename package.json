@@ -1,0 +1,22 @@
+{
+  "name": "outreach-manager",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local CLI that enriches outreach targets from a Research Queue and appends reviewable draft rows to Contacts and Outreach Log.",
+  "scripts": {
+    "enrich": "tsx src/cli.ts",
+    "seed": "tsx scripts/seed-workbook.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.2.0",
+    "exceljs": "^4.4.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
